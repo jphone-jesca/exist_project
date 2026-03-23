@@ -1,0 +1,7 @@
+button {
+	width: 120px;
+	padding: 10px;
+	cursor: pointer;
+	background: blue;
+	color: whitesmoke;
+}
